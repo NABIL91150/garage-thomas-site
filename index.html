@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garage Thomas — Réparateur Agréé Peugeot &amp; Station TotalEnergies | Malesherbes</title>
+    <meta name="description" content="Garage Thomas à Malesherbes (Le Malesherbois) depuis 1986 : Réparateur Agréé Peugeot, mécanique toutes marques, électronique ECU, carrosserie, carte grise SIV, station TotalEnergies 24h/24 et centre de lavage.">
+    <link rel="canonical" href="https://www.garage-thomas.net/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.garage-thomas.net/">
+    <meta property="og:title" content="Garage Thomas — Réparateur Agréé Peugeot &amp; Station TotalEnergies">
+    <meta property="og:description" content="Atelier Peugeot &amp; toutes marques, diagnostic électronique ECU, carrosserie, carte grise SIV, station TotalEnergies 24h/24 et centre de lavage à Malesherbes.">
+    <meta property="og:image" content="https://www.garage-thomas.net/images/01_Facade_Station_TotalEnergies_Garage_Thomas.jpg">
+
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <style>
+        /* Signature lumineuse 3 griffes Peugeot en arrière-plan */
+        .peugeot-claws {
+            background-image:
+                linear-gradient(115deg, transparent 42%, rgba(0, 98, 227, 0.14) 44%, rgba(77, 163, 255, 0.04) 46%, transparent 48%),
+                linear-gradient(115deg, transparent 50%, rgba(0, 98, 227, 0.12) 52%, rgba(77, 163, 255, 0.03) 54%, transparent 56%),
+                linear-gradient(115deg, transparent 58%, rgba(0, 98, 227, 0.10) 60%, rgba(77, 163, 255, 0.02) 62%, transparent 64%);
+        }
+
+        /* Effet de grille technique subtile */
+        .tech-grid {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        /* Mise en évidence du jour en cours dans les horaires */
+        .schedule-today {
+            background-color: rgba(0, 98, 227, 0.22) !important;
+            border-color: rgba(77, 163, 255, 0.55) !important;
+        }
+    </style>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":["AutoRepair","GasStation"],"name":"Garage Thomas","url":"https://www.garage-thomas.net/","telephone":"+33238348141","email":"contact@garage-thomas.net","image":"https://www.garage-thomas.net/images/03_Facade_Garage_Thomas_Peugeot.jpg","address":{"@type":"PostalAddress","streetAddress":"17 Rue Adolphe Cochery","postalCode":"45330","addressLocality":"Le Malesherbois","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":48.29833,"longitude":2.41795}}
+    </script>
+</head>
+<body class="bg-obsidian text-slate-100 font-sans antialiased selection:bg-cobalt-600 selection:text-white overflow-x-hidden">
+
+    <!-- ==================== BARRE DE NAVIGATION FIXE ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-obsidian/85 backdrop-blur-xl border-b border-white/[0.08]">
+        <div class="max-w-7xl 2xl:max-w-[96rem] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-4">
+
+                <!-- Identité & Logos officiels Peugeot + TotalEnergies -->
+                <a href="#accueil" class="flex items-center gap-3.5 group shrink-0">
+                    <!-- Blason Peugeot officiel (format agrandi) -->
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-anthracite-900 border border-white/15 flex items-center justify-center p-1.5 shadow-lg shadow-cobalt-600/15 group-hover:border-cobalt-400/60 transition-colors">
+                        <img src="https://upload.wikimedia.org/wikipedia/fr/9/9d/Peugeot_2021_Logo.svg" alt="Logo officiel Peugeot" class="w-full h-full object-contain" onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                        <!-- Secours SVG blason Peugeot -->
+                        <svg class="hidden w-8 h-8 text-white" viewBox="0 0 64 72" fill="none" aria-hidden="true">
+                            <path d="M6 6H58V40C58 54 45 64 32 68C19 64 6 54 6 40V6Z" fill="#0B0F17" stroke="#FFFFFF" stroke-width="3.5"/>
+                            <text x="32" y="21" text-anchor="middle" fill="#FFFFFF" font-family="Syne, sans-serif" font-size="7.5" font-weight="800" letter-spacing="1.2">PEUGEOT</text>
+                            <path d="M22 49L27 33L33 27L42 30L39 36L45 41L38 45L41 53L32 50L26 54L22 49Z" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+
+                    <div class="leading-tight">
+                        <div class="flex items-center gap-2">
+                            <span class="font-display font-extrabold text-[13px] min-[390px]:text-[15px] sm:text-xl tracking-tight text-white whitespace-nowrap">GARAGE THOMAS</span>
+                        </div>
+                        <div class="flex items-center gap-2 mt-0.5">
+                            <span class="font-mono text-[8px] min-[390px]:text-[9px] sm:text-[10px] uppercase tracking-wide sm:tracking-widest text-cobalt-400 whitespace-nowrap">Réparateur Agréé · Depuis 1986</span>
+                        </div>
+                    </div>
+
+                    <!-- Badge Logo TotalEnergies officiel (desktop) -->
+                    <div class="hidden 2xl:flex items-center pl-3 ml-1 border-l border-white/10">
+                        <div class="h-10 px-2.5 rounded-lg bg-white flex items-center justify-center shadow-sm">
+                            <img src="https://upload.wikimedia.org/wikipedia/fr/f/f7/Logo_TotalEnergies.svg" alt="Logo officiel TotalEnergies" class="h-7 w-auto object-contain" onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                            <span class="hidden font-display font-extrabold text-xs tracking-tight text-[#ED1C24]">TotalEnergies</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Liens de navigation (Desktop) -->
+                <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-300 whitespace-nowrap">
+                    <a href="#prestations" class="hover:text-white transition-colors">Prestations</a>
+                    <a href="#station" class="hover:text-white transition-colors">Station &amp; Lavage</a>
+                    <a href="#galerie" class="hover:text-white transition-colors">Galerie</a>
+                    <a href="#rdv" class="hover:text-white transition-colors">Devis &amp; RDV</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Horaires &amp; Accès</a>
+                </nav>
+
+                <!-- Indicateur en direct + CTA -->
+                <div class="flex items-center gap-3">
+                    <!-- Statut temps réel Europe/Paris -->
+                    <div id="nav-live-status" class="hidden md:inline-flex xl:hidden 2xl:inline-flex whitespace-nowrap items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1] text-xs font-mono">
+                        <span id="nav-live-dot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span id="nav-live-text" class="text-slate-200">Vérification...</span>
+                    </div>
+
+                    <a href="#rdv" class="hidden lg:inline-flex whitespace-nowrap items-center gap-2 px-4 py-2.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white text-sm font-semibold shadow-lg shadow-cobalt-600/25 transition-all">
+                        Prendre RDV
+                    </a>
+
+                    <!-- Bouton Menu Mobile -->
+                    <button type="button" id="mobile-menu-btn" class="xl:hidden p-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-white hover:bg-white/10 transition-colors" aria-label="Ouvrir le menu">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu déroulant Mobile -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-anthracite-900 border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+            <a href="#prestations" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06]">Prestations &amp; Atelier</a>
+            <a href="#station" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06]">Station TotalEnergies &amp; Lavage</a>
+            <a href="#galerie" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06]">Galerie Photos (10)</a>
+            <a href="#rdv" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06]">Prendre RDV / Devis</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-200 hover:bg-white/[0.06]">Horaires &amp; Contact</a>
+            <div class="pt-2">
+                <a href="tel:+33238348141" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-cobalt-600 text-white font-semibold text-sm">
+                    Appeler le 02 38 34 81 41
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="accueil" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden peugeot-claws tech-grid border-b border-white/[0.08]">
+            <!-- Halo bleu cobalt subtil -->
+            <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[42rem] h-[24rem] rounded-full bg-cobalt-600/20 blur-[120px]"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                    <!-- Colonne gauche : Message principal -->
+                    <div class="lg:col-span-7 space-y-7">
+                        <!-- Badges partenaires -->
+                        <div class="flex flex-wrap items-center gap-3">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cobalt-600/15 border border-cobalt-400/35 text-cobalt-400 font-mono text-xs font-semibold">
+                                <span class="w-1.5 h-1.5 rounded-full bg-cobalt-400"></span>
+                                RÉPARATEUR AGRÉÉ PEUGEOT
+                            </span>
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-400/30 text-emerald-300 font-mono text-xs font-semibold">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                CARBURANT AUTOMATIQUE 24H/24
+                            </span>
+                        </div>
+
+                        <h1 class="font-display font-extrabold text-[1.75rem] min-[390px]:text-[2rem] sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.06]">
+                            L'exigence constructeur au cœur de <span class="text-transparent bg-clip-text bg-gradient-to-r from-cobalt-400 to-sky-300">Malesherbes</span>.
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+                            Depuis <strong class="text-white">1986</strong>, le <strong class="text-white">Garage Thomas</strong> accompagne les automobilistes du Malesherbois : entretien Peugeot &amp; toutes marques, diagnostic électronique avancé, carrosserie, carte grise SIV, <strong class="text-white">station-service TotalEnergies</strong> et <strong class="text-white">centre de lavage complet</strong>.
+                        </p>
+
+                        <!-- Boutons d'action -->
+                        <div class="flex flex-wrap items-center gap-4 pt-1">
+                            <a href="#rdv" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white font-semibold text-sm sm:text-base shadow-xl shadow-cobalt-600/30 transition-all">
+                                Demander un devis / RDV
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+                            <a href="tel:+33238348141" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-semibold text-sm sm:text-base transition-all">
+                                <svg class="w-4 h-4 text-cobalt-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                02 38 34 81 41
+                            </a>
+                        </div>
+
+                        <!-- 4 indicateurs clés -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+                            <div class="p-3.5 rounded-2xl bg-anthracite-900/90 border border-white/[0.08]">
+                                <div class="font-display font-bold text-xl text-white">1986</div>
+                                <div class="text-xs text-titanium mt-0.5">Savoir-faire local</div>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-anthracite-900/90 border border-white/[0.08]">
+                                <div class="font-display font-bold text-xl text-cobalt-400">Peugeot</div>
+                                <div class="text-xs text-titanium mt-0.5">&amp; Toutes marques</div>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-anthracite-900/90 border border-white/[0.08]">
+                                <div class="font-display font-bold text-xl text-emerald-400">24h/24</div>
+                                <div class="text-xs text-titanium mt-0.5">Automates carburant</div>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-anthracite-900/90 border border-white/[0.08]">
+                                <div class="font-display font-bold text-xl text-sky-400">Lavage</div>
+                                <div class="text-xs text-titanium mt-0.5">Auto · Jets · Aspi</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne droite : Carte Vitrine Partenaires Officiels -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-3xl bg-anthracite-900/95 border border-white/[0.1] p-6 sm:p-7 shadow-2xl space-y-6">
+                            <!-- Double vitrine logos officiels -->
+                            <div class="grid grid-cols-2 gap-4">
+                                <!-- Carte Peugeot (agrandie) -->
+                                <div class="rounded-2xl bg-obsidian border border-white/10 p-5 flex flex-col items-center justify-center text-center gap-3">
+                                    <div class="w-16 h-16 flex items-center justify-center">
+                                        <img src="https://upload.wikimedia.org/wikipedia/fr/9/9d/Peugeot_2021_Logo.svg" alt="Peugeot Réparateur Agréé" class="w-full h-full object-contain" onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                                        <svg class="hidden w-14 h-14 text-white" viewBox="0 0 64 72" fill="none" aria-hidden="true">
+                                            <path d="M6 6H58V40C58 54 45 64 32 68C19 64 6 54 6 40V6Z" fill="#0B0F17" stroke="#FFFFFF" stroke-width="3.5"/>
+                                            <text x="32" y="21" text-anchor="middle" fill="#FFFFFF" font-family="Syne, sans-serif" font-size="7.5" font-weight="800">PEUGEOT</text>
+                                            <path d="M22 49L27 33L33 27L42 30L39 36L45 41L38 45L41 53L32 50L26 54L22 49Z" fill="#FFFFFF"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <div class="font-display font-bold text-sm text-white">Réparateur Agréé</div>
+                                        <div class="font-mono text-[10px] text-cobalt-400 uppercase tracking-wider mt-0.5">Garantie préservée</div>
+                                    </div>
+                                </div>
+
+                                <!-- Carte TotalEnergies (écrin blanc officiel) -->
+                                <div class="rounded-2xl bg-obsidian border border-white/10 p-5 flex flex-col items-center justify-center text-center gap-3">
+                                    <div class="w-full h-16 rounded-xl bg-white px-3 py-2 flex items-center justify-center shadow-inner">
+                                        <img src="https://upload.wikimedia.org/wikipedia/fr/f/f7/Logo_TotalEnergies.svg" alt="TotalEnergies Station-Service" class="max-h-12 w-auto object-contain" onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                                        <span class="hidden font-display font-extrabold text-sm text-[#ED1C24]">TotalEnergies</span>
+                                    </div>
+                                    <div>
+                                        <div class="font-display font-bold text-sm text-white">Station &amp; Lavage</div>
+                                        <div class="font-mono text-[10px] text-emerald-400 uppercase tracking-wider mt-0.5">Carburant 24h/24</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Résumé rapide des horaires -->
+                            <div class="space-y-2.5 text-xs">
+                                <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-obsidian/80 border border-white/[0.07]">
+                                    <span class="text-slate-300 font-medium">Atelier (Lun — Ven)</span>
+                                    <span class="font-mono text-white font-semibold">08h00-12h00 / 13h30-17h30</span>
+                                </div>
+                                <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-obsidian/80 border border-white/[0.07]">
+                                    <span class="text-slate-300 font-medium">Accueil Samedi</span>
+                                    <span class="font-mono text-white font-semibold">08h30 — 12h30</span>
+                                </div>
+                                <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-cobalt-600/15 border border-cobalt-500/40">
+                                    <span class="text-cobalt-400 font-semibold">Boutique Station</span>
+                                    <span class="font-mono text-white font-semibold">Lun 8h-18h · Mar-Ven 7h30-19h</span>
+                                </div>
+                                <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+                                    <span class="text-emerald-300 font-semibold">Carburant Automatique &amp; Lavage</span>
+                                    <span class="font-mono text-emerald-400 font-bold">24h/24 · CB</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between pt-2 border-t border-white/[0.08] text-xs text-titanium">
+                                <span>17 Rue Adolphe Cochery, 45330 Le Malesherbois</span>
+                                <a href="#contact" class="text-cobalt-400 hover:text-white font-semibold shrink-0 ml-2">Itinéraire →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION PRESTATIONS (GRILLE BENTO) ==================== -->
+        <section id="prestations" class="py-24 bg-obsidian border-b border-white/[0.08]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+                    <div class="max-w-2xl">
+                        <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 block mb-3">Atelier &amp; Services</span>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
+                            Toutes les compétences réunies sur un seul site.
+                        </h2>
+                    </div>
+                    <p class="text-sm text-titanium max-w-md">
+                        Pièces d'origine constructeur, équipements de diagnostic dernière génération et transparence totale sur nos devis.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <!-- Carte 1 -->
+                    <article class="group p-7 rounded-2xl bg-anthracite-900 border border-white/[0.08] hover:border-cobalt-500/50 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-cobalt-600/15 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Entretien &amp; Mécanique</h3>
+                        <p class="text-sm text-titanium leading-relaxed">
+                            Révision constructeur Peugeot (garantie préservée) et entretien toutes marques : distribution, embrayage, freinage, amortisseurs, climatisation.
+                        </p>
+                    </article>
+
+                    <!-- Carte 2 -->
+                    <article class="group p-7 rounded-2xl bg-anthracite-900 border border-white/[0.08] hover:border-amber-400/50 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Diagnostic Électronique &amp; ECU</h3>
+                        <p class="text-sm text-titanium leading-relaxed">
+                            Valise constructeur, recherche de pannes électriques complexes, boîtiers BSM/BSI et banc dédié à la programmation de calculateurs.
+                        </p>
+                    </article>
+
+                    <!-- Carte 3 -->
+                    <article class="group p-7 rounded-2xl bg-anthracite-900 border border-white/[0.08] hover:border-cobalt-500/50 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-cobalt-600/15 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Carrosserie, Peinture &amp; Vitrage</h3>
+                        <p class="text-sm text-titanium leading-relaxed">
+                            Débosselage, peinture en cabine, rénovation d'optiques et remplacement de pare-brise avec gestion de votre dossier assurance.
+                        </p>
+                    </article>
+
+                    <!-- Carte 4 -->
+                    <article class="group p-7 rounded-2xl bg-anthracite-900 border border-white/[0.08] hover:border-cobalt-500/50 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-cobalt-600/15 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Pneus &amp; Pré-Contrôle Technique</h3>
+                        <p class="text-sm text-titanium leading-relaxed">
+                            Montage, équilibrage, parallélisme et vérification complète avant contrôle technique pour rouler en toute sérénité.
+                        </p>
+                    </article>
+
+                    <!-- Carte 5 -->
+                    <article class="group p-7 rounded-2xl bg-anthracite-900 border border-white/[0.08] hover:border-cobalt-500/50 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-cobalt-600/15 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Vente Auto &amp; Carte Grise SIV</h3>
+                        <p class="text-sm text-titanium leading-relaxed">
+                            Véhicules neufs Peugeot, occasions révisées &amp; garanties, et service d'immatriculation rapide directement au garage.
+                        </p>
+                    </article>
+
+                    <!-- Carte 6 : Station & Lavage -->
+                    <article class="group p-7 rounded-2xl bg-gradient-to-br from-anthracite-900 to-cobalt-700/20 border border-emerald-500/30 hover:border-emerald-400/60 transition-all">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2">Station TotalEnergies &amp; Lavage</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Carburants Excellium en automate 24h/24, boutique d'accueil, portique de lavage automatique, jets haute pression et aspirateurs.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION STATION TOTALENERGIES & CENTRE DE LAVAGE ==================== -->
+        <section id="station" class="py-24 bg-anthracite-900 border-b border-white/[0.08]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+                    <!-- Colonne gauche : Présentation & Services -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-white shadow-md">
+                            <img src="https://upload.wikimedia.org/wikipedia/fr/f/f7/Logo_TotalEnergies.svg" alt="TotalEnergies" class="h-9 w-auto object-contain" onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');">
+                            <span class="hidden font-display font-extrabold text-base text-[#ED1C24]">TotalEnergies</span>
+                        </div>
+
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight leading-tight">
+                            Station-Service, Boutique &amp; Centre de Lavage.
+                        </h2>
+
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            Faites le plein à toute heure grâce à nos <strong class="text-white">automates CB ouverts 24h/24 et 7j/7</strong>, profitez de notre boutique (lubrifiants, accessoires, AdBlue, gonflage) et entretenez l'esthétique de votre véhicule sur notre piste de lavage complète.
+                        </p>
+
+                        <!-- Statut temps réel Station -->
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-obsidian border border-white/10 text-xs font-mono">
+                            <span id="station-section-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                            <span id="station-section-text" class="text-white font-semibold">Chargement du statut...</span>
+                        </div>
+                    </div>
+
+                    <!-- Colonne droite : Automates 24/24 + Lavage + Cadre bleu Horaires Boutique -->
+                    <div class="lg:col-span-7 space-y-4">
+
+                        <!-- Bandeau Service Carburant Automatique 24h/24 -->
+                        <div class="flex items-center justify-between gap-3 px-5 py-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/35">
+                            <div class="flex items-center gap-3">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                                <div>
+                                    <div class="font-display font-bold text-sm sm:text-base text-white">Service Carburant Automatique (CB)</div>
+                                    <div class="text-xs text-emerald-300/90">Accès libre aux pompes jour et nuit</div>
+                                </div>
+                            </div>
+                            <span class="font-mono text-xs sm:text-sm font-bold text-emerald-400 shrink-0">24h/24 · 7j/7</span>
+                        </div>
+
+                        <!-- Espace Lavage Automatique, Jets Haute Pression & Aspirateurs -->
+                        <div class="rounded-2xl bg-sky-500/10 border border-sky-400/35 p-5 space-y-3.5">
+                            <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-sky-400/20">
+                                <div class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M7.05 16.95l-1.414 1.414m12.728 0l-1.414-1.414M7.05 7.05L5.636 5.636"/>
+                                    </svg>
+                                    <span class="font-display font-bold text-sm sm:text-base text-white">Centre de Lavage &amp; Aspirateurs</span>
+                                </div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-300 font-mono text-[10px] font-semibold uppercase tracking-wider">Disponible</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                                <div class="px-3.5 py-3 rounded-xl bg-obsidian/70 border border-sky-400/20">
+                                    <div class="font-display font-semibold text-white">Lavage Automatique</div>
+                                    <div class="text-[11px] text-slate-300 mt-1">Portique programmes complets &amp; séchage</div>
+                                </div>
+                                <div class="px-3.5 py-3 rounded-xl bg-obsidian/70 border border-sky-400/20">
+                                    <div class="font-display font-semibold text-white">Jets Haute Pression</div>
+                                    <div class="text-[11px] text-slate-300 mt-1">Pistes HP mousse, rinçage &amp; finition</div>
+                                </div>
+                                <div class="px-3.5 py-3 rounded-xl bg-obsidian/70 border border-sky-400/20">
+                                    <div class="font-display font-semibold text-white">Aspirateurs</div>
+                                    <div class="text-[11px] text-slate-300 mt-1">Postes d'aspiration intérieure haute puissance</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CADRE BLEU DÉDIÉ : Tous les horaires de la boutique -->
+                        <div class="rounded-2xl bg-cobalt-600/20 border-2 border-cobalt-500/60 p-5 space-y-2.5 text-sm shadow-xl shadow-cobalt-600/15">
+                            <div class="flex items-center justify-between px-1 pb-2 border-b border-cobalt-400/30">
+                                <span class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt-400">Horaires Boutique &amp; Caisse</span>
+                                <span class="font-mono text-[11px] text-slate-200">Accueil Station</span>
+                            </div>
+                            <div data-station-days="1" class="schedule-row flex items-center justify-between px-4 py-2.5 rounded-xl bg-obsidian/70 border border-cobalt-400/20 transition-colors">
+                                <span class="text-slate-100 font-medium">Lundi</span>
+                                <span class="font-mono text-white font-semibold">08h00 — 18h00</span>
+                            </div>
+                            <div data-station-days="2,3,4,5" class="schedule-row flex items-center justify-between px-4 py-2.5 rounded-xl bg-obsidian/70 border border-cobalt-400/20 transition-colors">
+                                <span class="text-slate-100 font-medium">Mardi — Vendredi</span>
+                                <span class="font-mono text-white font-semibold">07h30 — 19h00</span>
+                            </div>
+                            <div data-station-days="6" class="schedule-row flex items-center justify-between px-4 py-2.5 rounded-xl bg-obsidian/70 border border-cobalt-400/20 transition-colors">
+                                <span class="text-slate-100 font-medium">Samedi</span>
+                                <span class="font-mono text-white font-semibold">08h00 — 16h00</span>
+                            </div>
+                            <div data-station-days="0" class="schedule-row flex items-center justify-between px-4 py-2.5 rounded-xl bg-obsidian/70 border border-cobalt-400/20 transition-colors">
+                                <span class="text-slate-100 font-medium">Dimanche (Boutique)</span>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-red-500/20 border border-red-400/40 text-red-300 font-mono text-xs font-semibold">Fermé · Automates 24h/24</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION ENGAGEMENTS (CONTRASTE PLATINE) ==================== -->
+        <section class="py-20 bg-platinum text-[#090C12] border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <span class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-cobalt-600 block mb-2">Pourquoi nous choisir</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-[#090C12]">
+                        La confiance d'un garage familial, la rigueur d'un réseau.
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                        <span class="font-mono text-xs font-bold text-cobalt-600">01 / AGRÉMENT</span>
+                        <h3 class="font-display font-bold text-lg mt-2 mb-2">Garantie constructeur</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Respect strict du plan d'entretien Peugeot et pièces d'origine certifiées.</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                        <span class="font-mono text-xs font-bold text-cobalt-600">02 / TRANSPARENCE</span>
+                        <h3 class="font-display font-bold text-lg mt-2 mb-2">Devis clair avant travaux</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Aucune intervention supplémentaire sans votre accord préalable.</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                        <span class="font-mono text-xs font-bold text-cobalt-600">03 / TECHNOLOGIE</span>
+                        <h3 class="font-display font-bold text-lg mt-2 mb-2">Électronique &amp; ECU</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Diagnostic poussé, banc calculateurs et micro-électronique embarquée.</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                        <span class="font-mono text-xs font-bold text-cobalt-600">04 / PROXIMITÉ</span>
+                        <h3 class="font-display font-bold text-lg mt-2 mb-2">Tout-en-un à Malesherbes</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Atelier, carrosserie, carte grise, station TotalEnergies et centre de lavage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION GALERIE PHOTOS (12 CLICHÉS) ==================== -->
+        <section id="galerie" class="py-24 bg-obsidian border-b border-white/[0.08]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+                    <div class="max-w-2xl">
+                        <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 block mb-3">En images · 10 clichés</span>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
+                            Découvrez le Garage Thomas.
+                        </h2>
+                        <p class="text-titanium text-sm mt-2.5 max-w-xl">
+                            Façade Station TotalEnergies, façade Atelier Peugeot, ponts élévateurs et pôle électronique.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Filtres de la galerie -->
+                <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Filtrer la galerie photos">
+                    <button type="button" data-gallery-filter="all" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-cobalt-600 text-white border border-cobalt-500 shadow-lg shadow-cobalt-600/20">
+                        Tout (10)
+                    </button>
+                    <button type="button" data-gallery-filter="station" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-anthracite-900 text-slate-300 border border-white/[0.08] hover:border-cobalt-500/50 hover:text-white">
+                        Façade &amp; Station (3)
+                    </button>
+                    <button type="button" data-gallery-filter="atelier" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-anthracite-900 text-slate-300 border border-white/[0.08] hover:border-cobalt-500/50 hover:text-white">
+                        Atelier &amp; Ponts (4)
+                    </button>
+                    <button type="button" data-gallery-filter="electronique" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-anthracite-900 text-slate-300 border border-white/[0.08] hover:border-cobalt-500/50 hover:text-white">
+                        Électronique &amp; ECU (3)
+                    </button>
+                </div>
+
+                <!-- Mise en avant panoramique des 2 Façades : Station & Atelier -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-6">
+                    <!-- Bannière 1 : Façade Station TotalEnergies -->
+                    <div data-open-gallery-index="0" class="facade-highlight group relative rounded-2xl overflow-hidden bg-gradient-to-br from-[#0B1E22] via-anthracite-900 to-obsidian border border-emerald-500/35 aspect-[16/10] cursor-pointer shadow-xl">
+                        <!-- Décor graphique propre si l'image locale n'est pas encore sur le serveur -->
+                        <div class="absolute inset-0 flex items-center justify-center opacity-20 pointer-events-none">
+                            <svg class="w-28 h-28 text-emerald-400" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <img data-filename="01_Facade_Station_TotalEnergies_Garage_Thomas.jpg" src="images/01_Facade_Station_TotalEnergies_Garage_Thomas.jpg" alt="Façade Station TotalEnergies Garage Thomas" class="relative z-10 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" onerror="this.classList.add('hidden')">
+                        <div class="absolute inset-0 z-20 bg-gradient-to-t from-obsidian/95 via-obsidian/35 to-transparent"></div>
+                        <div class="absolute top-4 left-4 z-30 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 font-mono text-[10px] font-semibold uppercase tracking-widest text-emerald-300">Façade Station</span>
+                            <span class="px-3 py-1 rounded-full bg-sky-500/20 backdrop-blur-md border border-sky-400/40 font-mono text-[10px] font-semibold uppercase tracking-widest text-sky-300">Lavage Auto · Jets · Aspirateurs</span>
+                        </div>
+                        <div class="absolute inset-x-0 bottom-0 z-30 p-5 sm:p-6">
+                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white">Station TotalEnergies &amp; Lavage</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Carburant automatique 24h/24, boutique d'accueil, portique de lavage, jets haute pression et aspirateurs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bannière 2 : Façade Atelier Peugeot -->
+                    <div data-open-gallery-index="2" class="facade-highlight group relative rounded-2xl overflow-hidden bg-gradient-to-br from-[#0A1833] via-anthracite-900 to-obsidian border border-cobalt-500/40 aspect-[16/10] cursor-pointer shadow-xl">
+                        <!-- Décor graphique propre si l'image locale n'est pas encore sur le serveur -->
+                        <div class="absolute inset-0 flex items-center justify-center opacity-20 pointer-events-none">
+                            <svg class="w-28 h-28 text-cobalt-400" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <img data-filename="03_Facade_Garage_Thomas_Peugeot.jpg" src="images/03_Facade_Garage_Thomas_Peugeot.jpg" alt="Façade Atelier Garage Thomas Peugeot" class="relative z-10 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" onerror="this.classList.add('hidden')">
+                        <div class="absolute inset-0 z-20 bg-gradient-to-t from-obsidian/95 via-obsidian/35 to-transparent"></div>
+                        <div class="absolute top-4 left-4 z-30 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-cobalt-600/25 backdrop-blur-md border border-cobalt-400/45 font-mono text-[10px] font-semibold uppercase tracking-widest text-cobalt-300">Façade Atelier</span>
+                            <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 font-mono text-[10px] font-semibold uppercase tracking-widest text-white">Réparateur Agréé Peugeot</span>
+                        </div>
+                        <div class="absolute inset-x-0 bottom-0 z-30 p-5 sm:p-6">
+                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white">Atelier Mécanique, Électronique &amp; Carrosserie</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1">Entretien Peugeot &amp; toutes marques, ponts élévateurs, diagnostic ECU et service carte grise SIV.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grille des 12 photos (remplie dynamiquement par le script) -->
+                <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION CONTACT & PRISE DE RENDEZ-VOUS ==================== -->
+        <section id="rdv" class="py-24 bg-anthracite-900 border-b border-white/[0.08]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+                    <div class="lg:col-span-5 space-y-5">
+                        <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 block">Contact &amp; Rendez-vous</span>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
+                            Contactez-nous ou planifiez votre rendez-vous.
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            Une question, une demande de devis ou un rendez-vous atelier ? Remplissez le formulaire ou écrivez-nous directement. Notre équipe vous répond rapidement pour confirmer votre créneau.
+                        </p>
+
+                        <!-- Carte Coordonnées Directes avec affichage contact@garage-thomas.net -->
+                        <div class="p-5 rounded-2xl bg-obsidian border border-white/[0.08] space-y-4 text-sm">
+                            <div class="font-display font-bold text-white">Coordonnées directes</div>
+
+                            <!-- Email officiel mis en avant -->
+                            <div class="p-3.5 rounded-xl bg-cobalt-600/15 border border-cobalt-500/40 flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="font-mono text-[10px] uppercase tracking-wider text-cobalt-400">Email officiel</div>
+                                    <a href="mailto:contact@garage-thomas.net" class="block font-mono font-semibold text-white hover:text-cobalt-300 truncate transition-colors mt-0.5">
+                                        contact@garage-thomas.net
+                                    </a>
+                                </div>
+                                <button type="button" data-copy-email="contact@garage-thomas.net" class="copy-email-btn shrink-0 px-3 py-1.5 rounded-lg bg-cobalt-600 hover:bg-cobalt-500 text-white font-mono text-[11px] font-semibold transition-colors">
+                                    Copier
+                                </button>
+                            </div>
+
+                            <!-- Téléphone -->
+                            <div class="flex items-center justify-between gap-3 px-3.5 py-3 rounded-xl bg-anthracite-900/80 border border-white/[0.06]">
+                                <div>
+                                    <div class="font-mono text-[10px] uppercase tracking-wider text-titanium">Téléphone atelier</div>
+                                    <a href="tel:+33238348141" class="inline-flex items-center gap-2 text-white hover:text-cobalt-400 font-mono font-semibold mt-0.5 transition-colors">
+                                        02 38 34 81 41
+                                    </a>
+                                </div>
+                                <a href="tel:+33238348141" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-white font-mono text-[11px] font-semibold transition-colors">
+                                    Appeler
+                                </a>
+                            </div>
+
+                            <div class="text-xs text-titanium leading-relaxed">
+                                Atelier ouvert du lundi au vendredi (<span class="text-slate-200 font-mono">08h00-12h00 / 13h30-17h30</span>) et samedi matin (<span class="text-slate-200 font-mono">08h30-12h30</span>).
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire interactif Contact & RDV -->
+                    <div class="lg:col-span-7">
+                        <form id="rdv-form" class="p-6 sm:p-8 rounded-3xl bg-obsidian border border-white/[0.1] space-y-5 shadow-2xl">
+                            <!-- Choix rapide d'objet / prestation -->
+                            <div>
+                                <label class="block font-mono text-xs uppercase tracking-wider text-slate-300 mb-3">Objet de votre demande</label>
+                                <div class="flex flex-wrap gap-2" id="service-chips">
+                                    <button type="button" data-service="Révision / Entretien" class="service-chip px-3.5 py-2 rounded-xl text-xs font-semibold bg-cobalt-600 text-white border border-cobalt-500 transition-all">Révision / Entretien</button>
+                                    <button type="button" data-service="Diagnostic Électronique / ECU" class="service-chip px-3.5 py-2 rounded-xl text-xs font-semibold bg-anthracite-900 text-slate-300 border border-white/10 hover:border-cobalt-400/50 transition-all">Diagnostic / ECU</button>
+                                    <button type="button" data-service="Carrosserie / Pare-brise" class="service-chip px-3.5 py-2 rounded-xl text-xs font-semibold bg-anthracite-900 text-slate-300 border border-white/10 hover:border-cobalt-400/50 transition-all">Carrosserie / Vitrage</button>
+                                    <button type="button" data-service="Pneus / Freinage" class="service-chip px-3.5 py-2 rounded-xl text-xs font-semibold bg-anthracite-900 text-slate-300 border border-white/10 hover:border-cobalt-400/50 transition-all">Pneus / Freinage</button>
+                                    <button type="button" data-service="Carte Grise SIV / Vente Auto" class="service-chip px-3.5 py-2 rounded-xl text-xs font-semibold bg-anthracite-900 text-slate-300 border border-white/10 hover:border-cobalt-400/50 transition-all">Carte Grise / Vente</button>
+                                    <button type="button" data-service="Demande de contact / Devis" class="service-chip px-3.5 py-2 rounded-xl text-xs font-semibold bg-anthracite-900 text-slate-300 border border-white/10 hover:border-cobalt-400/50 transition-all">Contact / Renseignement</button>
+                                </div>
+                                <input type="hidden" id="rdv-service" value="Révision / Entretien">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="rdv-name" class="block text-xs font-medium text-slate-300 mb-1.5">Nom &amp; Prénom *</label>
+                                    <input type="text" id="rdv-name" required placeholder="Ex : Jean Dupont" class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500">
+                                </div>
+                                <div>
+                                    <label for="rdv-phone" class="block text-xs font-medium text-slate-300 mb-1.5">Téléphone *</label>
+                                    <input type="tel" id="rdv-phone" required placeholder="06 00 00 00 00" class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="rdv-email" class="block text-xs font-medium text-slate-300 mb-1.5">Votre adresse Email *</label>
+                                    <input type="email" id="rdv-email" required placeholder="nom@exemple.fr" class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500">
+                                </div>
+                                <div>
+                                    <label for="rdv-vehicle" class="block text-xs font-medium text-slate-300 mb-1.5">Véhicule / Immatriculation</label>
+                                    <input type="text" id="rdv-vehicle" placeholder="Ex : Peugeot 3008 (AA-123-BB)" class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="rdv-date" class="block text-xs font-medium text-slate-300 mb-1.5">Date de rendez-vous souhaitée</label>
+                                    <input type="date" id="rdv-date" class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500">
+                                </div>
+                                <div>
+                                    <label for="rdv-slot" class="block text-xs font-medium text-slate-300 mb-1.5">Créneau horaire préféré</label>
+                                    <select id="rdv-slot" class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500">
+                                        <option value="Indifférent">Indifférent</option>
+                                        <option value="Matin (08h00 — 12h00)">Matin (08h00 — 12h00)</option>
+                                        <option value="Après-midi (13h30 — 17h30)">Après-midi (13h30 — 17h30)</option>
+                                        <option value="Samedi matin (08h30 — 12h30)">Samedi matin (08h30 — 12h30)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="rdv-notes" class="block text-xs font-medium text-slate-300 mb-1.5">Votre message / précisions</label>
+                                <textarea id="rdv-notes" rows="3" placeholder="Décrivez brièvement votre besoin, un voyant allumé ou votre demande de devis..." class="w-full px-4 py-3 rounded-xl bg-anthracite-900 border border-white/10 text-white text-sm focus:outline-none focus:border-cobalt-500"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white font-semibold text-sm sm:text-base shadow-lg shadow-cobalt-600/25 transition-all">
+                                Envoyer ma demande de contact / rendez-vous
+                            </button>
+
+                            <p class="text-center text-xs text-titanium">
+                                Destinataire : <a href="mailto:contact@garage-thomas.net" class="font-mono text-cobalt-400 hover:underline">contact@garage-thomas.net</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION HORAIRES, CONTACT & CARTE ==================== -->
+        <section id="contact" class="py-24 bg-obsidian border-b border-white/[0.08]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-12">
+                    <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 block mb-3">Nous trouver</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">Horaires &amp; Coordonnées.</h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <!-- Colonne gauche : 2 cartes horaires côte à côte -->
+                    <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                        <!-- Carte 1 : Horaires Atelier Peugeot -->
+                        <div class="bg-anthracite-900 rounded-2xl border border-white/[0.08] p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-white/[0.08]">
+                                    <h3 class="font-display font-bold text-base text-white">Atelier Peugeot</h3>
+                                    <span id="contact-atelier-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/[0.06] text-slate-300 font-mono text-[10px] font-semibold">
+                                        <span id="contact-atelier-dot" class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                                        <span id="contact-atelier-text">...</span>
+                                    </span>
+                                </div>
+                                <div class="space-y-2.5 text-xs">
+                                    <div data-atelier-days="1,2,3,4,5" class="schedule-row px-3 py-2.5 rounded-xl bg-obsidian/60 border border-white/[0.06]">
+                                        <div class="text-titanium">Lun — Ven</div>
+                                        <div class="font-mono text-white font-semibold mt-0.5">08h00-12h00 / 13h30-17h30</div>
+                                    </div>
+                                    <div data-atelier-days="6" class="schedule-row flex items-center justify-between px-3 py-2.5 rounded-xl bg-obsidian/60 border border-white/[0.06]">
+                                        <span class="text-titanium">Samedi (Accueil)</span>
+                                        <span class="font-mono text-white font-semibold">08h30 — 12h30</span>
+                                    </div>
+                                    <div data-atelier-days="0" class="schedule-row flex items-center justify-between px-3 py-2.5 rounded-xl bg-obsidian/60 border border-white/[0.06]">
+                                        <span class="text-titanium">Dimanche</span>
+                                        <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 font-mono text-[10px] font-semibold">Fermé</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5 pt-4 border-t border-white/[0.08] space-y-2 text-xs text-slate-300">
+                                <div><strong class="text-white">Adresse :</strong> 17 Rue Adolphe Cochery, 45330 Le Malesherbois</div>
+                                <div><strong class="text-white">Tél :</strong> <a href="tel:+33238348141" class="text-cobalt-400 hover:underline font-mono">02 38 34 81 41</a></div>
+                                <div><strong class="text-white">Email :</strong> <a href="mailto:contact@garage-thomas.net" class="text-cobalt-400 hover:underline font-mono">contact@garage-thomas.net</a></div>
+                            </div>
+                        </div>
+
+                        <!-- Carte 2 : Horaires Station TotalEnergies -->
+                        <div class="bg-anthracite-900 rounded-2xl border border-white/[0.08] p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-white/[0.08]">
+                                    <h3 class="font-display font-bold text-base text-white">Station TotalEnergies</h3>
+                                    <span id="contact-station-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/[0.06] text-slate-300 font-mono text-[10px] font-semibold">
+                                        <span id="contact-station-dot" class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                                        <span id="contact-station-text">...</span>
+                                    </span>
+                                </div>
+                                <div class="space-y-2.5 text-xs">
+                                    <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+                                        <span class="text-emerald-300 font-semibold">Automates CB</span>
+                                        <span class="font-mono text-emerald-400 font-bold">24h/24 · 7j/7</span>
+                                    </div>
+                                    <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-sky-500/10 border border-sky-400/30">
+                                        <span class="text-sky-300 font-semibold">Lavage Auto, Jets &amp; Aspi</span>
+                                        <span class="font-mono text-sky-400 font-bold">Disponible</span>
+                                    </div>
+                                    <!-- Cadre bleu dédié aux horaires de la boutique -->
+                                    <div class="rounded-xl bg-cobalt-600/20 border-2 border-cobalt-500/60 p-3 space-y-1.5">
+                                        <div class="font-mono text-[10px] font-bold uppercase tracking-wider text-cobalt-400 px-1 pb-1 border-b border-cobalt-400/25">
+                                            Boutique &amp; Caisse
+                                        </div>
+                                        <div data-station-days="1" class="schedule-row flex items-center justify-between px-2 py-1.5 rounded-lg border border-transparent">
+                                            <span class="text-slate-100">Lundi</span>
+                                            <span class="font-mono text-white font-semibold">08h00 — 18h00</span>
+                                        </div>
+                                        <div data-station-days="2,3,4,5" class="schedule-row flex items-center justify-between px-2 py-1.5 rounded-lg border border-transparent">
+                                            <span class="text-slate-100">Mar — Ven</span>
+                                            <span class="font-mono text-white font-semibold">07h30 — 19h00</span>
+                                        </div>
+                                        <div data-station-days="6" class="schedule-row flex items-center justify-between px-2 py-1.5 rounded-lg border border-transparent">
+                                            <span class="text-slate-100">Samedi</span>
+                                            <span class="font-mono text-white font-semibold">08h00 — 16h00</span>
+                                        </div>
+                                        <div data-station-days="0" class="schedule-row flex items-center justify-between px-2 py-1.5 rounded-lg border border-transparent">
+                                            <span class="text-slate-100">Dimanche</span>
+                                            <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-red-500/20 border border-red-400/40 text-red-300 font-mono text-[10px] font-semibold">Fermé</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Colonne droite : Carte interactive OpenStreetMap -->
+                    <div class="lg:col-span-5 flex flex-col gap-4">
+                        <div class="rounded-2xl overflow-hidden border border-white/[0.1] bg-anthracite-900 h-72 lg:h-full min-h-[290px]">
+                            <iframe
+                                title="Plan d'accès Garage Thomas Malesherbes"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=2.4119%2C48.2953%2C2.4239%2C48.3013&amp;layer=mapnik&amp;marker=48.29833%2C2.41795"
+                                class="w-full h-full border-0"
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Garage+Thomas+17+Rue+Adolphe+Cochery+45330+Le+Malesherbois" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-anthracite-900 hover:bg-cobalt-600 border border-white/10 text-xs font-semibold text-white transition-colors">
+                                Ouvrir Google Maps
+                            </a>
+                            <a href="https://waze.com/ul?q=17+Rue+Adolphe+Cochery+45330+Le+Malesherbois" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-anthracite-900 hover:bg-sky-600 border border-white/10 text-xs font-semibold text-white transition-colors">
+                                Itinéraire Waze
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== PIED DE PAGE ==================== -->
+    <footer class="bg-[#05070A] py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-white/[0.08]">
+                <div>
+                    <div class="font-display font-extrabold text-xl text-white">GARAGE THOMAS</div>
+                    <div class="text-xs text-titanium mt-1">
+                        17 Rue Adolphe Cochery · 45330 Le Malesherbois · www.garage-thomas.net ·
+                        <a href="mailto:contact@garage-thomas.net" class="text-cobalt-400 hover:text-white font-mono transition-colors">contact@garage-thomas.net</a>
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-slate-400">
+                        <span>Atelier Lun–Ven : 08h00-12h00 / 13h30-17h30</span>
+                        <span class="text-white/20">•</span>
+                        <span>Sam : 08h30-12h30</span>
+                        <span class="text-white/20">•</span>
+                        <span class="text-emerald-400">Carburant Automatique : 24h/24</span>
+                        <span class="text-white/20">•</span>
+                        <span class="text-sky-400">Lavage Auto, Jets HP &amp; Aspirateurs</span>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-anthracite-900 border border-white/10 p-1.5 flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/fr/9/9d/Peugeot_2021_Logo.svg" alt="Peugeot" class="w-full h-full object-contain" onerror="this.classList.add('hidden')">
+                    </div>
+                    <div class="h-11 px-3 rounded-xl bg-white flex items-center justify-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/fr/f/f7/Logo_TotalEnergies.svg" alt="TotalEnergies" class="h-7 w-auto object-contain" onerror="this.classList.add('hidden')">
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <div>© <span id="footer-year">2026</span> Société d'Exploitation du Garage Thomas Marcel. Tous droits réservés.</div>
+                <button type="button" id="open-legal-btn" class="text-slate-400 hover:text-white underline underline-offset-4 transition-colors">
+                    Mentions légales
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton d'appel flottant sur mobile -->
+    <a href="tel:+33238348141" class="fixed bottom-5 right-5 z-40 sm:hidden flex items-center gap-2 px-4 py-3 rounded-full bg-cobalt-600 text-white font-semibold text-xs shadow-2xl shadow-cobalt-600/40 border border-cobalt-400/50">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        Appeler
+    </a>
+
+    <!-- ==================== VISIONNEUSE PLEIN ÉCRAN (LIGHTBOX) ==================== -->
+    <div id="gallery-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-obsidian/95 backdrop-blur-xl p-4 sm:p-8" role="dialog" aria-modal="true" aria-label="Agrandissement photo">
+        <button type="button" id="lightbox-close" class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center transition-colors" aria-label="Fermer">
+            ✕
+        </button>
+        <button type="button" id="lightbox-prev" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center transition-colors" aria-label="Photo précédente">
+            ‹
+        </button>
+        <button type="button" id="lightbox-next" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center transition-colors" aria-label="Photo suivante">
+            ›
+        </button>
+        <div class="max-w-5xl w-full flex flex-col items-center gap-4">
+            <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto max-w-full rounded-2xl border border-white/15 shadow-2xl object-contain">
+            <div id="lightbox-fallback" class="hidden w-full max-w-2xl aspect-[16/10] rounded-2xl bg-anthracite-900 border border-white/15 flex flex-col items-center justify-center p-6 text-center gap-2">
+                <div id="lightbox-fallback-name" class="font-display font-bold text-lg text-white"></div>
+                <p class="text-xs text-titanium max-w-md">Photo en cours de chargement.</p>
+            </div>
+            <div class="flex items-center justify-between w-full max-w-3xl px-2 text-xs sm:text-sm">
+                <span id="lightbox-caption" class="font-display font-semibold text-white"></span>
+                <span id="lightbox-counter" class="font-mono text-titanium"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODALE CONFIRMATION RDV ==================== -->
+    <div id="rdv-modal" class="fixed inset-0 z-[95] hidden items-center justify-center bg-obsidian/90 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+        <div class="max-w-lg w-full rounded-3xl bg-anthracite-900 border border-white/15 p-6 sm:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="font-display font-bold text-xl text-white">Demande prête à envoyer</h3>
+                    <p class="text-xs text-cobalt-400 font-mono mt-0.5">Destinataire : contact@garage-thomas.net</p>
+                </div>
+                <button type="button" id="close-rdv-modal" class="p-2 rounded-lg bg-white/5 hover:bg-white/15 text-slate-300">✕</button>
+            </div>
+            <div id="rdv-summary" class="p-4 rounded-2xl bg-obsidian border border-white/10 text-xs text-slate-200 space-y-1.5 font-mono"></div>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <a id="rdv-mailto-link" href="#" class="flex-1 text-center py-3 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white font-semibold text-sm transition-colors">
+                    Ouvrir ma messagerie
+                </a>
+                <button type="button" id="copy-rdv-btn" class="flex-1 text-center py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm transition-colors">
+                    Copier le message
+                </button>
+            </div>
+            <div class="text-center">
+                <a href="tel:+33238348141" class="text-xs text-slate-400 hover:text-white font-mono underline underline-offset-4">
+                    Ou appeler directement le 02 38 34 81 41
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODALE MENTIONS LÉGALES ==================== -->
+    <div id="legal-modal" class="fixed inset-0 z-[95] hidden items-center justify-center bg-obsidian/90 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+        <div class="max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-3xl bg-anthracite-900 border border-white/15 p-6 sm:p-8 shadow-2xl space-y-4 text-sm text-slate-300">
+            <div class="flex items-center justify-between pb-3 border-b border-white/10">
+                <h3 class="font-display font-bold text-xl text-white">Mentions Légales</h3>
+                <button type="button" id="close-legal-modal" class="p-2 rounded-lg bg-white/5 hover:bg-white/15 text-slate-300">✕</button>
+            </div>
+            <p><strong class="text-white">Éditeur :</strong> Société d'Exploitation du Garage Thomas Marcel (SARL), capital social 7 622,45 €.</p>
+            <p><strong class="text-white">Siège social :</strong> 17 Rue Adolphe Cochery, Malesherbes, 45330 Le Malesherbois, France.</p>
+            <p><strong class="text-white">Immatriculation :</strong> RCS Orléans 334 641 834 · Code NAF 4511Z.</p>
+            <p><strong class="text-white">Contact :</strong> www.garage-thomas.net · Email : <a href="mailto:contact@garage-thomas.net" class="text-cobalt-400 hover:underline">contact@garage-thomas.net</a> · Téléphone : 02 38 34 81 41.</p>
+            <p><strong class="text-white">Directeur de la publication :</strong> Nabil Belgacem.</p>
+            <p><strong class="text-white">Hébergeur :</strong> GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · https://github.com</p>
+            <p><strong class="text-white">Données personnelles :</strong> Les informations saisies dans le formulaire de rendez-vous servent uniquement à préparer votre prise de contact avec le Garage Thomas et ne sont ni revendues ni stockées sur un serveur tiers.</p>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPT PRINCIPAL ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Année courante dans le footer
+            const yearEl = document.getElementById('footer-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // 1. MENU MOBILE
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+                document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+            }
+
+            // 2. DONNÉES DES 12 PHOTOS DU GARAGE THOMAS
+            const galleryPhotos = [
+                { file: '01_Facade_Station_TotalEnergies_Garage_Thomas.jpg', cat: 'station', tag: 'Façade & Station', tagColor: 'text-emerald-400', title: 'Façade Station TotalEnergies' },
+                { file: '02_Station_TotalEnergies_Malesherbes_Vue_Large.jpg', cat: 'station', tag: 'Station 24h/24', tagColor: 'text-emerald-400', title: 'Pistes TotalEnergies · Vue Large' },
+                { file: '03_Facade_Garage_Thomas_Peugeot.jpg', cat: 'station', tag: 'Réparateur Agréé', tagColor: 'text-cobalt-400', title: 'Façade Garage Thomas Peugeot' },
+                { file: '06_Atelier_Pont_Elevateur_Captur.jpg', cat: 'atelier', tag: 'Multi-Marques', tagColor: 'text-cobalt-400', title: 'Intervention sur Pont Élévateur' },
+                { file: '07_Peugeot_3008_Sur_Pont.jpg', cat: 'atelier', tag: 'Expertise Peugeot', tagColor: 'text-cobalt-400', title: 'Peugeot 3008 en Atelier' },
+                { file: '08_Peugeot_2008_Sur_Pont.jpg', cat: 'atelier', tag: 'Expertise Peugeot', tagColor: 'text-cobalt-400', title: 'Peugeot 2008 · Révision Constructeur' },
+                { file: '09_Audi_A3_Atelier.jpg', cat: 'atelier', tag: 'Multi-Marques', tagColor: 'text-cobalt-400', title: 'Audi A3 · Entretien Toutes Marques' },
+                { file: '10_Electronique_Banc_Programmation_Calculateur.jpg', cat: 'electronique', tag: 'Électronique Pro', tagColor: 'text-amber-400', title: 'Banc Programmation Calculateur' },
+                { file: '11_Electronique_Microcontroleur_ECU.jpg', cat: 'electronique', tag: 'Électronique Pro', tagColor: 'text-amber-400', title: 'Micro-électronique & ECU' },
+                { file: '12_Diagnostic_Electrique_BSM_Fusibles.jpg', cat: 'electronique', tag: 'Diagnostic', tagColor: 'text-amber-400', title: 'Diagnostic Électrique BSM & Fusibles' }
+            ];
+
+            // Construction de la grille des 12 photos avec fond graphique propre (jamais de cadre vide)
+            const galleryGrid = document.getElementById('gallery-grid');
+            const bgByCat = {
+                station: 'from-[#0A2024] via-anthracite-900 to-obsidian',
+                atelier: 'from-[#0A1833] via-anthracite-900 to-obsidian',
+                electronique: 'from-[#241A09] via-anthracite-900 to-obsidian'
+            };
+
+            galleryPhotos.forEach((photo, idx) => {
+                if (!galleryGrid) return;
+                const fig = document.createElement('figure');
+                fig.dataset.category = photo.cat;
+                fig.dataset.index = String(idx);
+                fig.className = `gallery-item group relative rounded-2xl overflow-hidden bg-gradient-to-br ${bgByCat[photo.cat]} border border-white/[0.1] aspect-[4/3] cursor-pointer`;
+                fig.innerHTML = `
+                    <div class="absolute inset-0 flex flex-col items-center justify-center p-4 text-center pointer-events-none select-none opacity-45">
+                        <span class="font-mono text-2xl font-bold text-white/30">${String(idx + 1).padStart(2, '0')}</span>
+                        <span class="font-mono text-[10px] text-slate-400 mt-1 truncate max-w-full">${photo.file}</span>
+                    </div>
+                    <img data-filename="${photo.file}" src="images/${photo.file}" alt="${photo.title}" loading="lazy" class="relative z-10 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.classList.add('hidden')">
+                    <figcaption class="absolute inset-x-0 bottom-0 z-20 p-4 bg-gradient-to-t from-obsidian/95 via-obsidian/70 to-transparent">
+                        <span class="font-mono text-[10px] uppercase tracking-widest ${photo.tagColor}">${photo.tag}</span>
+                        <div class="font-display font-semibold text-sm text-white">${photo.title}</div>
+                    </figcaption>
+                `;
+                galleryGrid.appendChild(fig);
+            });
+
+            // Filtres & Lightbox de la galerie
+            const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+            const items = Array.from(document.querySelectorAll('.gallery-item'));
+            const lightbox = document.getElementById('gallery-lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxFallback = document.getElementById('lightbox-fallback');
+            const lightboxFallbackName = document.getElementById('lightbox-fallback-name');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            const lightboxCounter = document.getElementById('lightbox-counter');
+
+            let visibleItems = items;
+            let currentIndex = 0;
+
+            filterButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.dataset.galleryFilter;
+                    filterButtons.forEach((b) => {
+                        b.classList.remove('bg-cobalt-600', 'text-white', 'border-cobalt-500', 'shadow-lg', 'shadow-cobalt-600/20');
+                        b.classList.add('bg-anthracite-900', 'text-slate-300', 'border-white/[0.08]');
+                    });
+                    btn.classList.remove('bg-anthracite-900', 'text-slate-300', 'border-white/[0.08]');
+                    btn.classList.add('bg-cobalt-600', 'text-white', 'border-cobalt-500', 'shadow-lg', 'shadow-cobalt-600/20');
+
+                    visibleItems = [];
+                    items.forEach((item) => {
+                        const match = filter === 'all' || item.dataset.category === filter;
+                        item.classList.toggle('hidden', !match);
+                        if (match) visibleItems.push(item);
+                    });
+                });
+            });
+
+            function showLightbox(idx) {
+                if (!visibleItems.length) return;
+                currentIndex = (idx + visibleItems.length) % visibleItems.length;
+                const fig = visibleItems[currentIndex];
+                const img = fig.querySelector('img');
+                const title = fig.querySelector('.font-display')?.textContent || img.alt;
+
+                if (img && !img.classList.contains('hidden') && img.naturalWidth > 0) {
+                    lightboxImg.src = img.currentSrc || img.src;
+                    lightboxImg.alt = title;
+                    lightboxImg.classList.remove('hidden');
+                    lightboxFallback.classList.add('hidden');
+                } else {
+                    lightboxImg.classList.add('hidden');
+                    lightboxFallback.classList.remove('hidden');
+                    lightboxFallbackName.textContent = title;
+                }
+
+                lightboxCaption.textContent = title;
+                lightboxCounter.textContent = `${currentIndex + 1} / ${visibleItems.length}`;
+                lightbox.classList.remove('hidden');
+                lightbox.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+
+            items.forEach((item) => {
+                item.addEventListener('click', () => {
+                    const idx = visibleItems.indexOf(item);
+                    showLightbox(idx >= 0 ? idx : 0);
+                });
+            });
+
+            document.querySelectorAll('.facade-highlight').forEach((card) => {
+                card.addEventListener('click', () => {
+                    const targetIdx = parseInt(card.dataset.openGalleryIndex, 10);
+                    document.querySelector('[data-gallery-filter="all"]').click();
+                    showLightbox(isNaN(targetIdx) ? 0 : targetIdx);
+                });
+            });
+
+            document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+            document.getElementById('lightbox-prev').addEventListener('click', () => showLightbox(currentIndex - 1));
+            document.getElementById('lightbox-next').addEventListener('click', () => showLightbox(currentIndex + 1));
+            lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+            document.addEventListener('keydown', (e) => {
+                if (lightbox.classList.contains('hidden')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') showLightbox(currentIndex - 1);
+                if (e.key === 'ArrowRight') showLightbox(currentIndex + 1);
+            });
+
+            // 3. FORMULAIRE RDV & MODALE
+            const serviceChips = document.querySelectorAll('.service-chip');
+            const serviceInput = document.getElementById('rdv-service');
+            serviceChips.forEach((chip) => {
+                chip.addEventListener('click', () => {
+                    serviceChips.forEach((c) => {
+                        c.classList.remove('bg-cobalt-600', 'text-white', 'border-cobalt-500');
+                        c.classList.add('bg-anthracite-900', 'text-slate-300', 'border-white/10');
+                    });
+                    chip.classList.remove('bg-anthracite-900', 'text-slate-300', 'border-white/10');
+                    chip.classList.add('bg-cobalt-600', 'text-white', 'border-cobalt-500');
+                    serviceInput.value = chip.dataset.service;
+                });
+            });
+
+            const rdvForm = document.getElementById('rdv-form');
+            const rdvModal = document.getElementById('rdv-modal');
+            const rdvSummary = document.getElementById('rdv-summary');
+            const rdvMailto = document.getElementById('rdv-mailto-link');
+            const copyRdvBtn = document.getElementById('copy-rdv-btn');
+            let lastPlainMessage = '';
+
+            // Utilitaire de copie compatible iFrame
+            function copyTextToClipboard(text, btn, defaultLabel, copiedLabel) {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try {
+                    document.execCommand('copy');
+                    if (btn) {
+                        btn.textContent = copiedLabel;
+                        setTimeout(() => { btn.textContent = defaultLabel; }, 2200);
+                    }
+                } catch (err) {
+                    console.error('Copie impossible :', err);
+                }
+                document.body.removeChild(ta);
+            }
+
+            // Boutons "Copier" l'adresse email contact@garage-thomas.net
+            document.querySelectorAll('.copy-email-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    copyTextToClipboard(btn.dataset.copyEmail || 'contact@garage-thomas.net', btn, 'Copier', 'Copié ✓');
+                });
+            });
+
+            rdvForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const service = serviceInput.value;
+                const name = document.getElementById('rdv-name').value.trim();
+                const phone = document.getElementById('rdv-phone').value.trim();
+                const email = document.getElementById('rdv-email').value.trim();
+                const vehicle = document.getElementById('rdv-vehicle').value.trim() || 'Non précisé';
+                const date = document.getElementById('rdv-date').value || 'À convenir';
+                const slot = document.getElementById('rdv-slot').value || 'Indifférent';
+                const notes = document.getElementById('rdv-notes').value.trim() || 'Aucune précision';
+
+                const esc = (t) => t.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+                rdvSummary.innerHTML = `
+                    <div><span class="text-slate-400">Objet :</span> ${esc(service)}</div>
+                    <div><span class="text-slate-400">Client :</span> ${esc(name)} (${esc(phone)})</div>
+                    <div><span class="text-slate-400">Email client :</span> ${esc(email)}</div>
+                    <div><span class="text-slate-400">Véhicule :</span> ${esc(vehicle)}</div>
+                    <div><span class="text-slate-400">RDV souhaité :</span> ${esc(date)} — ${esc(slot)}</div>
+                    <div><span class="text-slate-400">Message :</span> ${esc(notes)}</div>
+                `;
+
+                lastPlainMessage =
+                    `Destinataire : contact@garage-thomas.net\n` +
+                    `Objet : [Site Garage Thomas] ${service} — ${name}\n\n` +
+                    `Bonjour,\n\nDemande de contact / rendez-vous depuis www.garage-thomas.net :\n` +
+                    `- Objet : ${service}\n` +
+                    `- Nom : ${name}\n` +
+                    `- Téléphone : ${phone}\n` +
+                    `- Email : ${email}\n` +
+                    `- Véhicule : ${vehicle}\n` +
+                    `- Date souhaitée : ${date}\n` +
+                    `- Créneau horaire : ${slot}\n` +
+                    `- Message : ${notes}\n`;
+
+                const subject = encodeURIComponent(`[Site Garage Thomas] ${service} — ${name}`);
+                const body = encodeURIComponent(
+                    `Bonjour,\n\nDemande de contact / rendez-vous depuis www.garage-thomas.net :\n` +
+                    `- Objet : ${service}\n` +
+                    `- Nom : ${name}\n` +
+                    `- Téléphone : ${phone}\n` +
+                    `- Email : ${email}\n` +
+                    `- Véhicule : ${vehicle}\n` +
+                    `- Date souhaitée : ${date}\n` +
+                    `- Créneau horaire : ${slot}\n` +
+                    `- Message : ${notes}\n`
+                );
+                rdvMailto.href = `mailto:contact@garage-thomas.net?subject=${subject}&body=${body}`;
+
+                rdvModal.classList.remove('hidden');
+                rdvModal.classList.add('flex');
+            });
+
+            if (copyRdvBtn) {
+                copyRdvBtn.addEventListener('click', () => {
+                    copyTextToClipboard(lastPlainMessage, copyRdvBtn, 'Copier le message', 'Message copié ✓');
+                });
+            }
+
+            document.getElementById('close-rdv-modal').addEventListener('click', () => {
+                rdvModal.classList.add('hidden');
+                rdvModal.classList.remove('flex');
+            });
+            rdvModal.addEventListener('click', (e) => {
+                if (e.target === rdvModal) {
+                    rdvModal.classList.add('hidden');
+                    rdvModal.classList.remove('flex');
+                }
+            });
+
+            // 4. MODALE MENTIONS LÉGALES
+            const legalModal = document.getElementById('legal-modal');
+            const openLegalBtn = document.getElementById('open-legal-btn');
+            const closeLegalBtn = document.getElementById('close-legal-modal');
+            if (legalModal && openLegalBtn && closeLegalBtn) {
+                openLegalBtn.addEventListener('click', () => {
+                    legalModal.classList.remove('hidden');
+                    legalModal.classList.add('flex');
+                });
+                closeLegalBtn.addEventListener('click', () => {
+                    legalModal.classList.add('hidden');
+                    legalModal.classList.remove('flex');
+                });
+                legalModal.addEventListener('click', (e) => {
+                    if (e.target === legalModal) {
+                        legalModal.classList.add('hidden');
+                        legalModal.classList.remove('flex');
+                    }
+                });
+            }
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key !== 'Escape') return;
+                [rdvModal, legalModal].forEach((m) => { m.classList.add('hidden'); m.classList.remove('flex'); });
+            });
+
+            // 5. STATUT EN DIRECT OUVERT / FERMÉ (FUSEAU EUROPE/PARIS)
+            function updateLiveStatus() {
+                try {
+                    const now = new Date();
+                    const parisParts = new Intl.DateTimeFormat('en-GB', {
+                        timeZone: 'Europe/Paris',
+                        weekday: 'short',
+                        hour: '2-digit',
+                        minute: '2-digit',
+                        hour12: false
+                    }).formatToParts(now);
+
+                    const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+                    const dayStr = parisParts.find((p) => p.type === 'weekday')?.value || 'Mon';
+                    const day = dayMap[dayStr] ?? now.getDay();
+                    const hour = parseInt(parisParts.find((p) => p.type === 'hour')?.value || '0', 10);
+                    const minute = parseInt(parisParts.find((p) => p.type === 'minute')?.value || '0', 10);
+                    const mins = hour * 60 + minute;
+
+                    // Atelier Peugeot : Lun-Ven 08h00-12h00 / 13h30-17h30 | Sam 08h30-12h30 | Dim Fermé
+                    let atelierOpen = false;
+                    if (day >= 1 && day <= 5) {
+                        atelierOpen = (mins >= 8 * 60 && mins < 12 * 60) || (mins >= 13 * 60 + 30 && mins < 17 * 60 + 30);
+                    } else if (day === 6) {
+                        atelierOpen = (mins >= 8 * 60 + 30 && mins < 12 * 60 + 30);
+                    }
+
+                    // Boutique Station TotalEnergies : Lun 08h00-18h00 | Mar-Ven 07h30-19h00 | Sam 08h00-16h00 | Dim Fermé
+                    let boutiqueOpen = false;
+                    if (day === 1) {
+                        boutiqueOpen = (mins >= 8 * 60 && mins < 18 * 60);
+                    } else if (day >= 2 && day <= 5) {
+                        boutiqueOpen = (mins >= 7 * 60 + 30 && mins < 19 * 60);
+                    } else if (day === 6) {
+                        boutiqueOpen = (mins >= 8 * 60 && mins < 16 * 60);
+                    }
+
+                    // Mise à jour Navbar
+                    const navDot = document.getElementById('nav-live-dot');
+                    const navText = document.getElementById('nav-live-text');
+                    if (navDot && navText) {
+                        if (atelierOpen) {
+                            navDot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+                            navText.textContent = 'Atelier & Station ouverts';
+                        } else if (boutiqueOpen) {
+                            navDot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+                            navText.textContent = 'Boutique & Automates ouverts';
+                        } else {
+                            navDot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+                            navText.textContent = 'Automates 24h/24 ouverts';
+                        }
+                    }
+
+                    // Mise à jour Section Station
+                    const stDot = document.getElementById('station-section-dot');
+                    const stText = document.getElementById('station-section-text');
+                    if (stDot && stText) {
+                        stDot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse';
+                        stText.textContent = boutiqueOpen
+                            ? 'Boutique ouverte · Automates 24h/24'
+                            : 'Boutique fermée · Automates 24h/24 ouverts';
+                    }
+
+                    // Mise à jour Cartes Contact
+                    const caDot = document.getElementById('contact-atelier-dot');
+                    const caText = document.getElementById('contact-atelier-text');
+                    if (caDot && caText) {
+                        caDot.className = atelierOpen ? 'w-1.5 h-1.5 rounded-full bg-emerald-400' : 'w-1.5 h-1.5 rounded-full bg-red-400';
+                        caText.textContent = atelierOpen ? 'Ouvert' : 'Fermé';
+                    }
+
+                    const csDot = document.getElementById('contact-station-dot');
+                    const csText = document.getElementById('contact-station-text');
+                    if (csDot && csText) {
+                        csDot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-400';
+                        csText.textContent = boutiqueOpen ? 'Boutique + 24h/24' : 'Automates 24h/24';
+                    }
+
+                    // Surbrillance du jour en cours
+                    document.querySelectorAll('[data-atelier-days], [data-station-days]').forEach((row) => {
+                        const daysStr = row.dataset.atelierDays || row.dataset.stationDays || '';
+                        const daysArr = daysStr.split(',').map((d) => parseInt(d, 10));
+                        row.classList.toggle('schedule-today', daysArr.includes(day));
+                    });
+                } catch (err) {
+                    console.error('Erreur calcul horaires :', err);
+                }
+            }
+
+            updateLiveStatus();
+            setInterval(updateLiveStatus, 60000);
+        });
+    </script>
+</body>
+</html>
